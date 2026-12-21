@@ -1,6 +1,6 @@
 function Header() {
   return (
-    <header>
+    <header className="flex items-center justify-between border-b border-line h-20 px-6 md:px-12 lg:px-18">
       <a href="#">
         CS<span>.</span>
       </a>
