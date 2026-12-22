@@ -16,7 +16,10 @@ function Header() {
             <a href="#journey">Journey</a>
           </li>
         </ul>
-        <a href="#contact" className="cta">
+        <a
+          href="#contact"
+          className="inline-flex items-center py-[13px] px-[18px] bg-ink text-white"
+        >
           Let's talk
         </a>
       </nav>
