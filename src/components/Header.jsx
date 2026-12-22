@@ -18,7 +18,7 @@ function Header() {
         </ul>
         <a
           href="#contact"
-          className="inline-flex items-center py-[13px] px-[18px] bg-ink text-white"
+          className="inline-flex items-center py-[13px] px-[18px] bg-ink text-white hover:bg-blue hover:-translate-y-0.5 transition duration-250"
         >
           Let's talk
         </a>
