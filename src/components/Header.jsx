@@ -7,13 +7,28 @@ function Header() {
       <nav className="flex items-center gap-8 text-[13px] font-semibold">
         <ul className="flex gap-8">
           <li>
-            <a href="#about">About</a>
+            <a
+              href="#about"
+              className="hover:text-blue transition duration-250 hover:underline underline-offset-8"
+            >
+              About
+            </a>
           </li>
           <li>
-            <a href="#projects">Projects</a>
+            <a
+              href="#projects"
+              className="hover:text-blue transition duration-250 hover:underline underline-offset-8"
+            >
+              Projects
+            </a>
           </li>
           <li>
-            <a href="#journey">Journey</a>
+            <a
+              href="#journey"
+              className="hover:text-blue transition duration-250 hover:underline underline-offset-8"
+            >
+              Journey
+            </a>
           </li>
         </ul>
         <a
