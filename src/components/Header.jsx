@@ -4,8 +4,8 @@ function Header() {
       <a href="#" className="text-2xl font-extrabold tracking-[-0.08em]">
         CS<span className="text-blue">.</span>
       </a>
-      <nav>
-        <ul className="nav-links">
+      <nav className="flex items-center gap-8 text-[13px] font-semibold">
+        <ul className="flex gap-8">
           <li>
             <a href="#about">About</a>
           </li>
