@@ -1,8 +1,8 @@
 function Header() {
   return (
     <header className="flex items-center justify-between border-b border-line h-20 px-6 md:px-12 lg:px-18">
-      <a href="#">
-        CS<span>.</span>
+      <a href="#" className="text-2xl font-extrabold tracking-[-0.08em]">
+        CS<span className="text-blue">.</span>
       </a>
       <nav>
         <ul className="nav-links">
