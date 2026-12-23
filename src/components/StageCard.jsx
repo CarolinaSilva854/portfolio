@@ -17,9 +17,11 @@ function StageCard() {
         </div>
       </div>
       {/*Stage Role */}
-      <div>
-        <small>I am a</small>
-        <strong>Developer</strong>
+      <div className="flex flex-col mb-4">
+        <small className="font-mono uppercase opacity-70 text-[10px]">
+          I am a
+        </small>
+        <strong className="text-[35px] tracking-[-0.05em]">Developer</strong>
       </div>
       {/*Mode Switch*/}
       <div>
