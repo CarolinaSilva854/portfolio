@@ -13,7 +13,7 @@ function Hero() {
           I train ideas. I{" "}
           <em className="font-serif font-normal text-blue">code</em> solutions.
         </h1>
-        <p>
+        <p className="max-w-[590px] mt-[30px] text-[clamp(16px,1.4vw,20px)] leading-[1.7] text-ink-soft">
           I'm a Full-Stack Developer with a background in Physical Education. I
           bring energy, discipline, and a strong drive to build digital
           experiences that move people.
