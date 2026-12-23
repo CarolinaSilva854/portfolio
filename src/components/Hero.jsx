@@ -1,4 +1,5 @@
 import Button from "./Button";
+import StageCard from "./StageCard";
 
 function Hero() {
   return (
@@ -33,7 +34,9 @@ function Hero() {
           </a>
         </div>
       </div>
-      <div>wrgqergqergeqrgergeerg</div>
+      <div>
+        <StageCard />
+      </div>
     </section>
   );
 }
