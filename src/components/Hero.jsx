@@ -18,12 +18,18 @@ function Hero() {
           bring energy, discipline, and a strong drive to build digital
           experiences that move people.
         </p>
-        <div>
+        <div className="flex items-center gap-7.5 mt-9">
           <a href="#projects">
             Explore my work <span aria-hidden="true">→</span>
           </a>
-          <a href="#about">
-            Discover my story <span aria-hidden="true">→</span>
+          <a
+            href="#about"
+            className="font-bold text-xs pb-[7px] border-b border-ink"
+          >
+            Discover my story{" "}
+            <span className="ml-[10px]" aria-hidden="true">
+              →
+            </span>
           </a>
         </div>
       </div>
