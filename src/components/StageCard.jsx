@@ -33,14 +33,14 @@ function StageCard() {
         <button
           type="button"
           onClick={() => setMode("teacher")}
-          className="font-mono text-[10px] uppercase text-white/55 cursor-pointer"
+          className={`font-mono text-[10px] uppercase cursor-pointer ${mode === "teacher" ? "bg-lime text-ink" : "text-white/55"}`}
         >
           Teacher
         </button>
         <button
           type="button"
           onClick={() => setMode("developer")}
-          className="font-mono text-[10px] uppercase bg-lime text-ink cursor-pointer"
+          className={`font-mono text-[10px] uppercase cursor-pointer ${mode === "developer" ? "bg-lime text-ink" : "text-white/55"}`}
         >
           Developer
         </button>
