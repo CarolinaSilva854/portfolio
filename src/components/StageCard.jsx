@@ -24,9 +24,19 @@ function StageCard() {
         <strong className="text-[35px] tracking-[-0.05em]">Developer</strong>
       </div>
       {/*Mode Switch*/}
-      <div>
-        <button type="button">Teacher</button>
-        <button type="button">Developer</button>
+      <div className="grid grid-cols-2 h-[47px] bg-black/20 p-1">
+        <button
+          type="button"
+          className="font-mono text-[10px] uppercase text-white/55 cursor-pointer"
+        >
+          Teacher
+        </button>
+        <button
+          type="button"
+          className="font-mono text-[10px] uppercase bg-lime text-ink cursor-pointer"
+        >
+          Developer
+        </button>
       </div>
     </div>
   );
