@@ -2,8 +2,12 @@ function Hero() {
   return (
     <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18">
       <div>
-        <p>
-          <span aria-hidden="true"></span>Available for opportunities
+        <p className="flex items-center gap-[10px] mb-7 uppercase font-medium tracking-[0.13em] text-[10px] font-mono">
+          <span
+            className="w-2 h-2 rounded-full bg-green animate-pulse"
+            aria-hidden="true"
+          ></span>
+          Available for opportunities
         </p>
         <h1>
           I train ideas. I <em>code</em> solutions.
