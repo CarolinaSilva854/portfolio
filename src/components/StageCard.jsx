@@ -1,4 +1,7 @@
+import { useState } from "react";
+
 function StageCard() {
+  const [mode, setMode] = useState("developer");
   return (
     <div className="flex flex-col w-full max-w-[455px] aspect-[0.83] bg-blue text-white p-7 shadow-[24px_28px_0_rgba(16,18,15,0.1)] rotate-1">
       {/*TopLine*/}
@@ -27,12 +30,14 @@ function StageCard() {
       <div className="grid grid-cols-2 h-[47px] bg-black/20 p-1">
         <button
           type="button"
+          onClick={() => setMode("teacher")}
           className="font-mono text-[10px] uppercase text-white/55 cursor-pointer"
         >
           Teacher
         </button>
         <button
           type="button"
+          onClick={() => setMode("developer")}
           className="font-mono text-[10px] uppercase bg-lime text-ink cursor-pointer"
         >
           Developer
