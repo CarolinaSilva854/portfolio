@@ -1,6 +1,6 @@
 function Hero() {
   return (
-    <section>
+    <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18">
       <div>
         <p>
           <span aria-hidden="true"></span>Available for opportunities
@@ -22,7 +22,7 @@ function Hero() {
           </a>
         </div>
       </div>
-      <div></div>
+      <div>wrgqergqergeqrgergeerg</div>
     </section>
   );
 }
