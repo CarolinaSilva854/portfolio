@@ -9,8 +9,9 @@ function Hero() {
           ></span>
           Available for opportunities
         </p>
-        <h1>
-          I train ideas. I <em>code</em> solutions.
+        <h1 className="text-[clamp(54px,6.4vw,103px)] leading-[0.91] tracking-[-0.075em] font-semibold">
+          I train ideas. I{" "}
+          <em className="font-serif font-normal text-blue">code</em> solutions.
         </h1>
         <p>
           I'm a Full-Stack Developer with a background in Physical Education. I
