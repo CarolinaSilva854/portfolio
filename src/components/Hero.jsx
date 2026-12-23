@@ -34,7 +34,7 @@ function Hero() {
           </a>
         </div>
       </div>
-      <div>
+      <div className="flex items-center justify-center min-h-130 ">
         <StageCard />
       </div>
     </section>
