@@ -1,3 +1,5 @@
+import Button from "./Button";
+
 function Hero() {
   return (
     <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18">
@@ -19,9 +21,7 @@ function Hero() {
           experiences that move people.
         </p>
         <div className="flex items-center gap-7.5 mt-9">
-          <a href="#projects">
-            Explore my work <span aria-hidden="true">→</span>
-          </a>
+          <Button href="#projects">Explore my work</Button>
           <a
             href="#about"
             className="font-bold text-xs pb-[7px] border-b border-ink"
