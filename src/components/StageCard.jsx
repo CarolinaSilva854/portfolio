@@ -24,7 +24,9 @@ function StageCard() {
         <small className="font-mono uppercase opacity-70 text-[10px]">
           I am a
         </small>
-        <strong className="text-[35px] tracking-[-0.05em]">Developer</strong>
+        <strong className="text-[35px] tracking-[-0.05em]">
+          {mode === "developer" ? "Developer" : "Teacher"}
+        </strong>
       </div>
       {/*Mode Switch*/}
       <div className="grid grid-cols-2 h-[47px] bg-black/20 p-1">
