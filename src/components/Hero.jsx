@@ -43,6 +43,13 @@ function Hero() {
             learning mode
           </span>
         </FloatNote>
+        <FloatNote className="-left-[24px] bottom-[75px] py-[14px] px-[17px] rotate-[-5deg] leading-[1.5] text-[9px]">
+          <span
+            aria-hidden="true"
+            className="size-[7px] rounded-full bg-coral inline-block mr-[5px]"
+          ></span>
+          constant energy
+        </FloatNote>
       </div>
     </section>
   );
