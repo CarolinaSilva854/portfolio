@@ -4,7 +4,7 @@ function StageCard() {
   const [mode, setMode] = useState("developer");
   return (
     <div
-      className={`flex flex-col w-full max-w-[455px] aspect-[0.83] text-white p-7 shadow-[24px_28px_0_rgba(16,18,15,0.1)] transition duration-500 ${mode === "teacher" ? "bg-coral -rotate-1" : "bg-blue rotate-1"}`}
+      className={`flex flex-col w-full max-w-[455px] aspect-[0.83] text-white p-7 shadow-[24px_28px_0_rgba(16,18,15,0.1)] transition duration-500 relative z-3 ${mode === "teacher" ? "bg-coral -rotate-1" : "bg-blue rotate-1"}`}
     >
       {/*TopLine*/}
       <div className="flex justify-between font-mono font-normal uppercase text-[9px] tracking-[0.12em]">
