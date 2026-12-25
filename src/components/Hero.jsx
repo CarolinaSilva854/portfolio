@@ -37,8 +37,11 @@ function Hero() {
       </div>
       <div className="flex items-center justify-center min-h-130 relative">
         <StageCard />
-        <FloatNote className="hidden md:block">
-          I'm a Full-Stack Developer with a background in Physical Education.
+        <FloatNote className="-right-[15px] top-[70px] py-[15px] px-[18px] rotate-[4deg] text-[20px] text-blue">
+          <span aria-hidden="true">{"</>"}</span>
+          <span className="block text-[8px] text-ink-soft mt-[3px]">
+            learning mode
+          </span>
         </FloatNote>
       </div>
     </section>
