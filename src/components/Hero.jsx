@@ -1,9 +1,10 @@
 import Button from "./Button";
 import StageCard from "./StageCard";
+import FloatNote from "./FloatNote";
 
 function Hero() {
   return (
-    <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18">
+    <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18 relative">
       <div>
         <p className="flex items-center gap-[10px] mb-7 uppercase font-medium tracking-[0.13em] text-[10px] font-mono">
           <span
@@ -34,8 +35,11 @@ function Hero() {
           </a>
         </div>
       </div>
-      <div className="flex items-center justify-center min-h-130 ">
+      <div className="flex items-center justify-center min-h-130 relative">
         <StageCard />
+        <FloatNote className="hidden md:block">
+          I'm a Full-Stack Developer with a background in Physical Education.
+        </FloatNote>
       </div>
     </section>
   );
