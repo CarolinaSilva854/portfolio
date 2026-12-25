@@ -4,7 +4,7 @@ import FloatNote from "./FloatNote";
 
 function Hero() {
   return (
-    <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18 relative">
+    <section className="grid lg:grid-cols-2 items-center gap-12 min-h-[calc(100vh-80px)] px-6 md:px-12 lg:px-18 overflow-hidden">
       <div>
         <p className="flex items-center gap-[10px] mb-7 uppercase font-medium tracking-[0.13em] text-[10px] font-mono">
           <span
@@ -36,6 +36,14 @@ function Hero() {
         </div>
       </div>
       <div className="flex items-center justify-center min-h-130 relative">
+        <div
+          aria-hidden="true"
+          className="absolute size-[540px] rounded-full border border-ink/15"
+        ></div>
+        <div
+          aria-hidden="true"
+          className="absolute w-[650px] h-[330px] rounded-full border border-ink/15 rotate-[-30deg]"
+        ></div>
         <StageCard />
         <FloatNote className="-right-[15px] top-[70px] py-[15px] px-[18px] rotate-[4deg] text-[20px] text-blue">
           <span aria-hidden="true">{"</>"}</span>
