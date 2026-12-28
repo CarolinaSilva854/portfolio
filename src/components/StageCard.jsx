@@ -30,7 +30,7 @@ function StageCard() {
             <span
               key={index}
               aria-hidden="true"
-              className={`absolute ${satellite} rounded-full bg-white border-3 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
+              className={`absolute ${satellite} rounded-full bg-white border-3 transition-colors duration-500 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
             ></span>
           ))}
           {/*Circle lime*/}
