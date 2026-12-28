@@ -8,9 +8,10 @@ const satellites = [
 
 function StageCard() {
   const [mode, setMode] = useState("developer");
+  const isTeacher = mode === "teacher";
   return (
     <div
-      className={`flex flex-col w-full max-w-[455px] aspect-[0.83] text-white p-7 shadow-[24px_28px_0_rgba(16,18,15,0.1)] transition duration-500 relative z-3 ${mode === "teacher" ? "bg-coral -rotate-1" : "bg-blue rotate-1"}`}
+      className={`flex flex-col w-full max-w-[455px] aspect-[0.83] text-white p-7 shadow-[24px_28px_0_rgba(16,18,15,0.1)] transition duration-500 relative z-3 ${isTeacher ? "bg-coral -rotate-1" : "bg-blue rotate-1"}`}
     >
       {/*TopLine*/}
       <div className="flex justify-between font-mono font-normal uppercase text-[9px] tracking-[0.12em]">
@@ -30,7 +31,7 @@ function StageCard() {
             <span
               key={satellite}
               aria-hidden="true"
-              className={`absolute ${satellite} rounded-full bg-white border-3 transition-colors duration-500 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
+              className={`absolute ${satellite} rounded-full bg-white border-3 transition-colors duration-500 ${isTeacher ? "border-coral" : "border-blue"}`}
             ></span>
           ))}
           {/*Circle lime*/}
@@ -45,24 +46,24 @@ function StageCard() {
           I am a
         </small>
         <strong className="text-[35px] tracking-[-0.05em]">
-          {mode === "developer" ? "Developer" : "Teacher"}
+          {isTeacher ? "Teacher" : "Developer"}
         </strong>
       </div>
       {/*Mode Switch*/}
       <div className="grid grid-cols-2 h-[47px] bg-black/20 p-1">
         <button
           type="button"
-          aria-pressed={mode === "teacher"}
+          aria-pressed={isTeacher}
           onClick={() => setMode("teacher")}
-          className={`font-mono text-[10px] uppercase cursor-pointer ${mode === "teacher" ? "bg-lime text-ink" : "text-white/55"}`}
+          className={`font-mono text-[10px] uppercase cursor-pointer ${isTeacher ? "bg-lime text-ink" : "text-white/55"}`}
         >
           Teacher
         </button>
         <button
           type="button"
-          aria-pressed={mode === "developer"}
+          aria-pressed={!isTeacher}
           onClick={() => setMode("developer")}
-          className={`font-mono text-[10px] uppercase cursor-pointer ${mode === "developer" ? "bg-lime text-ink" : "text-white/55"}`}
+          className={`font-mono text-[10px] uppercase cursor-pointer ${!isTeacher ? "bg-lime text-ink" : "text-white/55"}`}
         >
           Developer
         </button>
@@ -70,4 +71,5 @@ function StageCard() {
     </div>
   );
 }
+
 export default StageCard;
