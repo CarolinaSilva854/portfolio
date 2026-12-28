@@ -8,7 +8,7 @@ function Hero() {
       <div>
         <p className="flex items-center gap-[10px] mb-7 uppercase font-medium tracking-[0.13em] text-[10px] font-mono">
           <span
-            className="w-2 h-2 rounded-full bg-green animate-pulse"
+            className="w-2 h-2 rounded-full bg-green motion-safe:animate-pulse"
             aria-hidden="true"
           ></span>
           Available for opportunities
