@@ -26,9 +26,9 @@ function StageCard() {
           {/*Outer ring*/}
           <div className="absolute -inset-[24px] rounded-full border border-dashed border-white/20"></div>
           {/*Satellites*/}
-          {satellites.map((satellite, index) => (
+          {satellites.map((satellite) => (
             <span
-              key={index}
+              key={satellite}
               aria-hidden="true"
               className={`absolute ${satellite} rounded-full bg-white border-3 transition-colors duration-500 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
             ></span>
