@@ -1,5 +1,11 @@
 import { useState } from "react";
 
+const satellites = [
+  "size-[14px] top-[5px] left-[55px]",
+  "size-[14px] -right-[3px] bottom-[73px]",
+  "size-[9px] left-[10px] bottom-[36px]",
+];
+
 function StageCard() {
   const [mode, setMode] = useState("developer");
   return (
@@ -20,18 +26,13 @@ function StageCard() {
           {/*Outer ring*/}
           <div className="absolute -inset-[24px] rounded-full border border-dashed border-white/20"></div>
           {/*Satellites*/}
-          <span
-            aria-hidden="true"
-            className={`absolute size-[14px] top-[5px] left-[55px] rounded-full bg-white border-3 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
-          ></span>
-          <span
-            aria-hidden="true"
-            className={`absolute size-[14px] -right-[3px] bottom-[73px] rounded-full bg-white border-3 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
-          ></span>
-          <span
-            aria-hidden="true"
-            className={`absolute size-[9px] left-[10px] bottom-[36px] rounded-full bg-white border-3 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
-          ></span>
+          {satellites.map((satellite, index) => (
+            <span
+              key={index}
+              aria-hidden="true"
+              className={`absolute ${satellite} rounded-full bg-white border-3 ${mode === "teacher" ? "border-coral" : "border-blue"}`}
+            ></span>
+          ))}
           {/*Circle lime*/}
           <div className="size-[105px] rounded-full bg-lime text-ink flex items-center justify-center font-mono text-3xl motion-safe:animate-reverse-spin">
             {"</>"}
