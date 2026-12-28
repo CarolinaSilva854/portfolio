@@ -52,6 +52,7 @@ function StageCard() {
       <div className="grid grid-cols-2 h-[47px] bg-black/20 p-1">
         <button
           type="button"
+          aria-pressed={mode === "teacher"}
           onClick={() => setMode("teacher")}
           className={`font-mono text-[10px] uppercase cursor-pointer ${mode === "teacher" ? "bg-lime text-ink" : "text-white/55"}`}
         >
@@ -59,6 +60,7 @@ function StageCard() {
         </button>
         <button
           type="button"
+          aria-pressed={mode === "developer"}
           onClick={() => setMode("developer")}
           className={`font-mono text-[10px] uppercase cursor-pointer ${mode === "developer" ? "bg-lime text-ink" : "text-white/55"}`}
         >
