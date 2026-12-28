@@ -14,7 +14,11 @@ function StageCard() {
       {/*Identity visual*/}
       <div className="flex-1 flex items-center justify-center">
         {/*Ring*/}
-        <div className="size-[245px] rounded-full border border-white/60 flex items-center justify-center motion-safe:animate-slow-spin">
+        <div className="size-[245px] rounded-full border border-white/60 flex items-center justify-center motion-safe:animate-slow-spin relative">
+          {/*Inner ring*/}
+          <div className="absolute inset-[22px] rounded-full border border-white/20"></div>
+          {/*Outer ring*/}
+          <div className="absolute -inset-[24px] rounded-full border border-dashed border-white/20"></div>
           {/*Circle lime*/}
           <div className="size-[105px] rounded-full bg-lime text-ink flex items-center justify-center font-mono text-3xl motion-safe:animate-reverse-spin">
             {"</>"}
